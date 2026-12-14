@@ -11,3 +11,6 @@ All threading services removed. 16 retained treatments have editorial descriptio
 
 ## Gift vouchers and offers
 New proposed consultation and package prices require owner approval. Gift and package forms open the customer email app; no payment or voucher issuance occurs. Confirm voucher terms before launch.
+
+## Combined edition
+Includes the original Blogger profile, introduction video link, Artistry feature link and social links, plus newly drafted beauty journal articles. Verify qualifications, hours, prices and social destinations before publishing. Video and original Canva photos remain externally hosted. No live payment or booking integration is active.

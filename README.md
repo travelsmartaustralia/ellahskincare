@@ -14,3 +14,8 @@ New proposed consultation and package prices require owner approval. Gift and pa
 
 ## Combined edition
 Includes the original Blogger profile, introduction video link, Artistry feature link and social links, plus newly drafted beauty journal articles. Verify qualifications, hours, prices and social destinations before publishing. Video and original Canva photos remain externally hosted. No live payment or booking integration is active.
+
+Compact edition: standalone blog/journal removed. Existing profile and skincare guidance integrated into About. Original Canva photos retained. YouTube channel linked; direct original video and additional Blogger photos could not be retrieved. Expandable panels retain consultation pricing, gift forms, offers and integration options. External booking/payment configuration remains necessary.
+
+
+Local animated introduction: assets/ellah-intro.mp4 (silent, 12 seconds). Upload assets with the HTML. Original Canva photos and logo still require internet access.
